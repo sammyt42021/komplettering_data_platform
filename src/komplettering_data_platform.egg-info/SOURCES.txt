@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/etl_project/__init__.py
+src/etl_project/api.py
+src/etl_project/extract.py
+src/etl_project/kafka_io.py
+src/etl_project/load.py
+src/etl_project/main.py
+src/etl_project/pipeline.py
+src/etl_project/transform.py
+src/komplettering_data_platform.egg-info/PKG-INFO
+src/komplettering_data_platform.egg-info/SOURCES.txt
+src/komplettering_data_platform.egg-info/dependency_links.txt
+src/komplettering_data_platform.egg-info/entry_points.txt
+src/komplettering_data_platform.egg-info/requires.txt
+src/komplettering_data_platform.egg-info/top_level.txt
+tests/test_transform.py
